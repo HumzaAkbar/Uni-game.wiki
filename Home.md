@@ -8,6 +8,15 @@ The game is a multiplayer genre it is created using python in pygame it is about
 
 **Features**
 
+1. Player 1 movement WASD
+2. Player 2 Movement Arrow keys
+3. Player 1 fire key F
+4. Player 2 fire key Enter
+5. Players have Health Bar
+6. Start menu 
+7. Background Music
+8. 
+
 **Game Diagram**
 
 <img width="637" alt="Screenshot 2023-10-30 at 12 49 31" src="https://github.com/HumzaAkbar/Uni-game/assets/147521622/483b9709-969f-4354-ba3b-fd43a4c573e9">
