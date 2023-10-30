@@ -24,3 +24,12 @@ The game is a multiplayer genre it is created using python in pygame it is about
 **Game Testing**
 
 **ScreenShots**
+
+**Evaluation**
+1. More complex game 
+2. Power ups
+3. More character choice
+4. Advanced levels 
+5. Better design
+6. More movement variety
+7. More weapon variety
