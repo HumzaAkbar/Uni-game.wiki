@@ -2,6 +2,8 @@
 
 **Game Description**
 
+The game is a multiplayer genre it is created using python in pygame it is about two players against each other competing to eliminate one another until one is left standing, It has basic movements such as the arrow keys and WASD for movement with firing keys such as F used to shoot each other.
+
 **Planning**
 
 **Features**
