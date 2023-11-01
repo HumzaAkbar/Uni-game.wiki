@@ -26,8 +26,7 @@ The game is a multiplayer genre it is created using python in pygame it is about
 **ScreenShots**
 <img width="921" alt="Screenshot 2023-11-01 at 19 54 13" src="https://github.com/HumzaAkbar/Uni-game/assets/147521622/a3a1a0a3-cf12-41a4-98eb-6640c8e9c928">
 <img width="1440" alt="Screenshot 2023-11-01 at 19 49 55" src="https://github.com/HumzaAkbar/Uni-game/assets/147521622/a1f174b7-bd5a-4836-bc5c-
-<img width="1440" alt="Screenshot 2023-11-01 at 19 50 36" src="https://github.com/HumzaAkbar/Uni-game/assets/147521622/4b700e3c-d250-4b7f-ac8b-8232c0470152">
-6a101d7f6514">
+<img width="1440" alt="Screenshot 2023-11-01 at 19 50 36" src="https://github.com/HumzaAkbar/Uni-game/assets/147521622/4b700e3c-d250-4b7f-ac8b-8232c0470152">6a101d7f6514">
 <img width="1440" alt="Screenshot 2023-11-01 at 19 50 52" src="https://github.com/HumzaAkbar/Uni-game/assets/147521622/036f77f4-10b1-48a3-9984-3696c4493041">
 <img width="1440" alt="Screenshot 2023-11-01 at 19 51 08" src="https://github.com/HumzaAkbar/Uni-game/assets/147521622/ee5f0eb4-86ec-48eb-92c1-0d53d81595c6">
 <img width="1440" alt="Screenshot 2023-11-01 at 19 51 23" src="https://github.com/HumzaAkbar/Uni-game/assets/147521622/5110a1d0-ec2e-49d7-a6e2-55a97bd83a5c">
