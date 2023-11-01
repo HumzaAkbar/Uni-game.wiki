@@ -33,3 +33,6 @@ The game is a multiplayer genre it is created using python in pygame it is about
 5. Better design
 6. More movement variety
 7. More weapon variety
+8. More map choices
+9. More integrated designs to help people with difficulty
+10. Menu with multiple options
