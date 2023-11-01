@@ -24,6 +24,8 @@ The game is a multiplayer genre it is created using python in pygame it is about
 **Game Testing**
 
 **ScreenShots**
+<img width="1440" alt="Screenshot 2023-11-01 at 21 20 04" src="https://github.com/HumzaAkbar/Uni-game/assets/147521622/c591c03d-c586-4f7b-a521-4d0739362721">
+<img width="1440" alt="Screenshot 2023-11-01 at 21 20 53" src="https://github.com/HumzaAkbar/Uni-game/assets/147521622/e16ef765-b163-4ab8-ad0a-64ec6639ba76">
 <img width="921" alt="Screenshot 2023-11-01 at 19 54 13" src="https://github.com/HumzaAkbar/Uni-game/assets/147521622/a3a1a0a3-cf12-41a4-98eb-6640c8e9c928">
 <img width="1440" alt="Screenshot 2023-11-01 at 19 49 55" src="https://github.com/HumzaAkbar/Uni-game/assets/147521622/a1f174b7-bd5a-4836-bc5c-
 <img width="1440" alt="Screenshot 2023-11-01 at 19 50 36" src="https://github.com/HumzaAkbar/Uni-game/assets/147521622/4b700e3c-d250-4b7f-ac8b-8232c0470152">6a101d7f6514">
