@@ -2,7 +2,7 @@
 
 **Game Description**
 
-The game is a multiplayer genre it is created using python in pygame it is about two players against each other competing to eliminate one another until one is left standing, It has basic movements such as the arrow keys and WASD for movement with firing keys such as F used to shoot each other.
+The game is a multiplayer genre it is created using python in pygame it is about two players against each other competing to eliminate one another until one is left standing, It has basic mechanics such as the arrow keys and WASD for movement with firing keys such as RCTRL and LCTRL used to shoot each other, It is a Space theme and inspired by space invaders.
 
 **Planning**
 
@@ -10,12 +10,12 @@ The game is a multiplayer genre it is created using python in pygame it is about
 
 1. Player 1 movement WASD
 2. Player 2 Movement Arrow keys
-3. Player 1 fire key F
-4. Player 2 fire key Enter
+3. Player 1 fire key RCTRL
+4. Player 2 fire key LCTRL
 5. Players have Health Bar
-6. Start menu 
+6. Shooting Sound Effect
 7. Background Music
-8. 
+8. Opponent Hit Sound Effect
 
 **Game Diagram**
 
