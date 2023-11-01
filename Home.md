@@ -16,6 +16,7 @@ The game is a multiplayer genre it is created using python in pygame it is about
 6. Shooting Sound Effect
 7. Background Music
 8. Opponent Hit Sound Effect
+9. Winner declared at end of game
 
 **Game Diagram**
 
