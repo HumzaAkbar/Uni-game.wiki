@@ -5,6 +5,7 @@
 The game is a multiplayer genre it is created using python in pygame it is about two players against each other competing to eliminate one another until one is left standing, It has basic mechanics such as the arrow keys and WASD for movement with firing keys such as RCTRL and LCTRL used to shoot each other, It is a Space theme and inspired by space invaders.
 
 **Planning**
+![image_50383617](https://github.com/HumzaAkbar/Uni-game/assets/147521622/5f0368f2-e509-4246-a39e-4e8f4bbe7ec5)
 
 **Features**
 
