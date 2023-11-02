@@ -41,6 +41,10 @@ The game is a multiplayer genre it is created using python in pygame it is about
 <img width="1440" alt="Screenshot 2023-11-02 at 12 01 52" src="https://github.com/HumzaAkbar/Uni-game/assets/148211609/00659b37-3ea2-40a3-8f9a-1031ec5ded13">
 
 
+<img width="1440" alt="Screenshot 2023-11-02 at 12 27 38" src="https://github.com/HumzaAkbar/Uni-game/assets/148211609/5059298f-b90c-44ba-a2f4-b9b5e1f7b75a">
+
+<img width="1440" alt="Screenshot 2023-11-02 at 12 24 34" src="https://github.com/HumzaAkbar/Uni-game/assets/148211609/f27849f9-cf85-4804-8e54-b4d5ee9aba2b">
+<img width="1440" alt="Screenshot 2023-11-02 at 12 27 09" src="https://github.com/HumzaAkbar/Uni-game/assets/148211609/d3b0cde2-faed-46ef-93ef-7825ac666b22">
 
 
 
